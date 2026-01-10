@@ -1,4 +1,4 @@
-## Ououtlook-no-popup
+## outlook-no-popup
 A tiny utility to disable the Outlook security popup when attempting to send an email/appointment using COM (This occurs when the anti-virus is out of date) using only memory reads and writes.
 
 ![alt text](media/popup.png)
